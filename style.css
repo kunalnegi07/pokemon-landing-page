@@ -81,3 +81,39 @@ a{
     padding: 10px 30px;
     border-radius: 10px;
 }
+
+.container2{
+    display: flex;
+    flex-direction: column;
+}
+
+.Information{
+    display: flex;
+    justify-content: space-around;
+    margin: 200px;
+    margin-top: 0px;
+}
+
+.heading2{
+    display: flex;
+    justify-content: center;
+}
+
+.heading-text{
+    font-size: 70px;
+    font-weight: bold;
+}
+
+.card{
+    display: flex;
+    flex-direction: column;
+    width: 400px;
+}
+
+.infotxt{
+    font-size: 23px;
+}
+.pic{
+    width: 400px;
+    height: 400px;
+}
